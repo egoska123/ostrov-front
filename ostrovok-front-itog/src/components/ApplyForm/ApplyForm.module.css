@@ -1,0 +1,194 @@
+/* контейнер формы — фикс ширина, высота около 80vh, скругление и обводка */
+.wrap {
+  display: flex;
+  width: 700px;
+  max-width: 100%;
+  height: 88vh;                 /* ~896px на обычных экранах */
+  max-height: 896px;
+  padding: 24px 16px;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  flex-shrink: 0;
+  border-radius: 32px;
+  border: 1px solid rgba(14, 65, 210, 0.70);
+  background: #FFF;
+}
+
+/* верхняя строка */
+.top {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 12px;
+  background: rgba(14, 65, 210, 0.08);
+}
+.email {
+  color: #2D3137;
+  font: 14px/18px Arial, sans-serif;
+}
+.link {
+  color: #0E41D2;
+  font: 14px/18px Arial, sans-serif;
+  text-decoration: none;
+}
+.link:hover { text-decoration: underline; }
+
+/* заголовок */
+.title {
+  margin: 0;
+  text-align: center;
+  color: #1E1E1E;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+/* прокручиваемая область */
+.scroll {
+  width: 100%;
+  flex: 1 1 auto;
+  overflow: auto;
+  padding-right: 4px; /* небольшой запас для скроллбара */
+}
+
+/* сама форма */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 4px 2px 8px;
+}
+
+/* поля */
+.fieldset {
+  border: 1px solid rgba(14,65,210,.25);
+  border-radius: 16px;
+  padding: 12px;
+}
+.legend {
+  padding: 0 6px;
+  color: #2D3137;
+  font: 700 16px/20px Arial, sans-serif;
+}
+.input {
+  width: 100%;
+  margin-top: 8px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #0E41D2;
+  outline: none;
+  font: 16px/20px Arial, sans-serif;
+  background: #fff;
+}
+.input:focus {
+  box-shadow: 0 0 0 3px rgba(14, 65, 210, 0.2);
+}
+
+/* радиокнопки */
+.option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 4px;
+  cursor: pointer;
+  user-select: none;
+}
+.option input { accent-color: #0E41D2; }
+
+/* ====== ВОПРОС №9 (текст) ====== */
+.textarea {
+  width: 100%;
+  min-height: 132px;
+  resize: vertical;
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 2px solid #0E41D2;
+  outline: none;
+  font: 16px/20px Arial, sans-serif;
+  background: #fff;
+}
+.textarea:focus {
+  box-shadow: 0 0 0 3px rgba(14,65,210,.15);
+}
+.note {
+  margin-top: 6px;
+  color: #6B7280;
+  font: 12px/16px Arial, sans-serif;
+}
+
+/* ====== ЗАГРУЗКА ФОТО ====== */
+.uploadSection { margin-top: 12px; }
+.uploadTitle {
+  color: #2D3137;
+  font: 700 16px/20px Arial, sans-serif;
+  margin-bottom: 8px;
+}
+
+/* сетка превью/плюса */
+.uploadGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.uploadInput { display: none; }
+
+.uploadTile {
+  width: 96px;
+  height: 96px;
+  border-radius: 16px;
+  border: 2px solid #0E41D2;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.uploadTile:hover {
+  box-shadow: 0 0 0 3px rgba(14,65,210,.12);
+}
+
+/* иконка плюса */
+.plusIcon {
+  width: 32px;
+  height: 32px;
+  stroke: #0E41D2;
+  stroke-width: 4;
+  stroke-linecap: round;
+  fill: none;
+}
+
+/* превью */
+.thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 14px; /* чуть меньше рамки, чтобы не перекрывать скругление */
+}
+
+/* нижняя панель с кнопкой – вне скролла */
+.footer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.submit {
+  display: inline-flex;
+  min-width: 180px;
+  padding: 14px 20px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-radius: 12px;
+  background: #0E41D2;
+  color: #FFF;
+  font: 700 16px/20px Arial, sans-serif;
+  border: none;
+  cursor: pointer;
+}
+.submit:hover { filter: brightness(1.05); }
+.submit:active { transform: translateY(1px); }

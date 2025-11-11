@@ -1,0 +1,298 @@
+/* ================== HotelDetails.module.css ================== */
+
+/* Контейнер всего блока */
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+/* -------- Верхняя карточка отеля -------- */
+.card {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 16px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.media {
+  padding: 8px;
+}
+
+.img {
+  width: 100%;
+  height: 100%;
+  min-height: 190px;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+}
+
+.content {
+  padding: 12px 16px 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.head {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-items: start;
+}
+
+.name {
+  margin: 0;
+  color: #2d3137;
+  font: 700 20px/24px Arial, sans-serif;
+}
+
+.docs {
+  text-align: right;
+  color: #6b7280;
+  font: 12px/16px Arial, sans-serif;
+}
+
+.addr {
+  color: #2d3137;
+  font: 14px/20px Arial, sans-serif;
+  opacity: 0.95;
+}
+
+/* серая «капсула» */
+.grayBox {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #f5f6f8;
+  border-radius: 12px;
+}
+
+.features {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: #2d3137;
+  font: 14px/18px Arial, sans-serif;
+}
+
+.features li + li {
+  margin-top: 6px;
+}
+
+.priceCol {
+  text-align: right;
+}
+
+.price {
+  color: #2d3137;
+  font: 700 18px/20px Arial, sans-serif;
+  white-space: nowrap;
+}
+
+.per {
+  color: #6b7280;
+  font: 12px/16px Arial, sans-serif;
+}
+
+.paid {
+  position: absolute;
+  right: 12px;
+  bottom: -14px;
+  background: #fff;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  color: #1a8f3a;
+  font: 700 12px/14px Arial, sans-serif;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 12px;
+}
+
+.btnGhost {
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: #fff;
+  color: #2d3137;
+  cursor: pointer;
+}
+
+.btnPrimary {
+  margin-left: auto;
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: none;
+  background: #0e41d2;
+  color: #fff;
+  font: 700 16px/20px Arial, sans-serif;
+  cursor: pointer;
+}
+
+.btnPrimary:hover {
+  filter: brightness(1.05);
+}
+
+/* --------- Нижняя сетка --------- */
+.bottomGrid {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 16px;
+}
+
+@media (max-width: 960px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+  .bottomGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ================= InfoBlock ================= */
+.infoWrap {
+  border-radius: 16px;
+  background: #f7f7f7;
+  padding: 16px;
+}
+
+.blockTitle {
+  margin: 0 0 8px 0;
+  color: #2d3137;
+  font: 700 16px/20px Arial, sans-serif;
+}
+
+.infoRow {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+.ringBox {
+  width: 96px;
+  height: 96px;
+}
+
+.ringText {
+  fill: #2d3137;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.infoTexts {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.overall {
+  color: #1ec67a;
+  font: 700 16px/20px Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.iBadge {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  color: #2d3137;
+  font: 12px/16px Arial, sans-serif;
+}
+
+.details {
+  margin: 0;
+  color: #2d3137;
+  font: 14px/20px Arial, sans-serif;
+  opacity: 0.9;
+}
+
+/* ================= StatusBlock (скролл скрыт + стрелки-изображения) ================= */
+.statusWrap {
+  border-radius: 16px;
+  background: #f7f7f7;
+  padding: 16px;
+}
+
+/* фикс. высота, прокрутка без видимого скроллбара */
+.stepsScroll {
+  max-height: 260px;
+  overflow: auto;
+  -ms-overflow-style: none;  /* IE/Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+.stepsScroll::-webkit-scrollbar { /* Chrome/Safari */
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+.steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stepItem {
+  padding: 8px 0;
+}
+
+/* строка шага (кружок + текст) */
+.stepRow {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 10px;
+  align-items: center;
+}
+
+.bullet {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  color: #fff;
+  font: 700 14px/14px Arial, sans-serif;
+}
+.bulletDone    { background: #8a5a00; }  /* коричневый */
+.bulletCurrent { background: #0e41d2; }  /* синий */
+.bulletWaiting { background: #9ca3af; }  /* серый */
+
+.stepText  { color: #2d3137; font: 16px/22px Arial, sans-serif; }
+.stepTitle { display: inline-flex; align-items: center; gap: 8px; }
+.tick      { color: #2d3137; font-weight: 700; }
+.clock     { font-size: 14px; opacity: 0.85; }
+
+/* картинка-стрелка под пунктом */
+.separator {
+  display: flex;
+  justify-content: flex-start;
+  padding: 6px 5px 0px;
+}
+.separator img {
+  width: 20px;
+  height: 20px;
+  opacity: 0.65;
+}

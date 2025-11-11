@@ -1,0 +1,139 @@
+/* Контейнер */
+.wrap {
+  display: flex;
+  width: 700px;
+  max-width: 100%;
+  height: 88vh;
+  max-height: 896px;
+  padding: 24px 16px;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  flex-shrink: 0;
+  border-radius: 32px;
+  border: 1px solid rgba(14, 65, 210, 0.70);
+  background: #FFF;
+}
+
+/* Верхняя плашка */
+.top {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 12px;
+  background: rgba(14, 65, 210, 0.08);
+}
+.email { color: #2D3137; font: 14px/18px Arial, sans-serif; }
+.progress { color: #0E41D2; font: 700 14px/18px Arial, sans-serif; }
+
+/* Прокрутка всего содержимого */
+.scroll { width: 100%; flex: 1 1 auto; overflow: auto; padding-right: 4px; }
+.scrollStack { display: flex; flex-direction: column; gap: 16px; }
+
+/* HERO — 100px, текст по центру */
+.hero { position: relative; width: 100%; height: 100px; border-radius: 16px; overflow: hidden; }
+.heroImg { width: 100%; height: 100%; object-fit: cover; display: block; filter: brightness(.75); }
+.heroOverlay { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 0 12px; }
+.heroText { display: grid; gap: 4px; }
+.heroTitle,
+.heroDates {
+  color: #E1E1E1;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 20px;
+}
+
+/* Заголовок секции */
+.title {
+  margin: 0;
+  color: #1E1E1E;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+/* Форма */
+.form { display: flex; flex-direction: column; gap: 16px; padding: 4px 2px 8px; }
+
+/* Блоки формы */
+.fieldset { border: 1px solid rgba(14,65,210,.25); border-radius: 16px; padding: 12px; }
+.legend { padding: 0 6px; color: #2D3137; font: 700 16px/20px Arial, sans-serif; }
+.subHead { margin: 6px 0 8px; color: #2D3137; font: 700 14px/18px Arial, sans-serif; }
+.option { display: flex; align-items: center; gap: 10px; padding: 6px 4px; cursor: pointer; user-select: none; }
+.option input { accent-color: #0E41D2; }
+.radioCol { display: grid; gap: 6px; }
+
+/* Чипы 1..10 */
+.scoreChips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  min-width: 28px;
+  height: 28px;
+  padding: 0 6px;
+  border-radius: 8px;
+  border: 1px solid rgba(14,65,210,.5);
+  background: #fff;
+  color: #0E41D2;
+  font: 700 14px/26px Arial, sans-serif;
+  text-align: center;
+  cursor: pointer;
+}
+.chipActive { background: #0E41D2; color: #fff; }
+
+/* Загрузка фото — input вложен в label и перекрывает её */
+.uploadGrid { display: flex; flex-wrap: wrap; gap: 12px; }
+
+.uploadTile {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  border-radius: 16px;
+  border: 2px solid #0E41D2;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.uploadTile:hover { box-shadow: 0 0 0 3px rgba(14,65,210,.12); }
+
+/* сам input — кликабельная «маска» поверх плитки */
+.uploadInput {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.plusIcon {
+  width: 32px;
+  height: 32px;
+  stroke: #0E41D2;
+  stroke-width: 4;
+  stroke-linecap: round;
+  fill: none;
+}
+
+.thumb { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 14px; }
+
+/* Низ */
+.footer { width: 100%; display: flex; justify-content: center; }
+.submit {
+  display: inline-flex;
+  min-width: 180px;
+  padding: 14px 20px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-radius: 12px;
+  background: #0E41D2;
+  color: #FFF;
+  font: 700 16px/20px Arial, sans-serif;
+  border: none;
+  cursor: pointer;
+}
+.submit:hover { filter: brightness(1.05); }
+.submit:active { transform: translateY(1px); }

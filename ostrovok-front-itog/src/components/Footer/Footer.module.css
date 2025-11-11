@@ -1,0 +1,138 @@
+.footer {
+  background: #fff;
+  padding: 24px;
+  margin-top: 32px;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: minmax(240px, 320px) 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.logo svg { display: block; }
+
+.badges {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.qr {
+    display: flex;
+    height: 135px;
+    padding: 16px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    flex-shrink: 0;
+    border-radius: 16px;
+    border: 1px solid #E5E5E5;
+    background: #F4F4F4;
+}
+
+.cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(180px, 1fr));
+  gap: 24px;
+}
+
+.colTitle {
+  color: #2D3137;
+  font-family: Arial;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 20px; /* 125% */
+  margin-bottom: 8px;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.link {
+  color: #868686;
+  font-family: Arial;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px; /* 125% */
+  text-decoration: none;
+}
+.link:hover { text-decoration: underline; }
+
+.hr {
+  height: 1px;
+  background: rgba(0, 0, 0, 0.20);
+  margin: 20px 0;
+}
+
+.middle {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.security { max-width: 620px; }
+
+.secTitle {
+  color: #2D3137;
+  font-family: Arial;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 20px; /* 125% */
+  margin-bottom: 8px;
+}
+.secText {
+  color: #868686;
+  font-family: Arial;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px; /* 125% */
+}
+
+.payments {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.payBadge {
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #F4F6F8;
+  color: #2D3137;
+  font: 12px Arial, sans-serif;
+}
+
+.bottom {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.mutedLink {
+  color: #868686;
+  font-family: Arial;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px; /* 125% */
+  text-decoration: none;
+}
+.mutedLink:hover { text-decoration: underline; }

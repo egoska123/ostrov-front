@@ -1,0 +1,84 @@
+.cont {
+  position: relative;
+  display: flex;
+  width: 100vw;
+  padding: 2vh 0;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-color: #B7C6F2;
+  overflow: hidden;
+}
+
+/* Кнопка «назад» слева сверху */
+.backBtn {
+  position: absolute;
+  left: 24px;
+  top: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #fff;
+  color: #2D3137;
+  border: 1px solid rgba(0,0,0,.08);
+  box-shadow: 0 2px 10px rgba(0,0,0,.06);
+  cursor: pointer;
+  font: 14px/18px Arial, sans-serif;
+}
+.backBtn:hover { filter: brightness(1.02); }
+.backIcon {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+/* Заглушки для шагов 2/3 (карточка как форма) */
+.stub {
+  width: 700px;
+  max-width: 100%;
+  padding: 24px 20px;
+  border-radius: 32px;
+  border: 1px solid rgba(14, 65, 210, 0.70);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.stubTitle {
+  margin: 0;
+  color: #1E1E1E;
+  font: 700 18px/22px Arial, sans-serif;
+  text-align: center;
+}
+.stubText {
+  margin: 0;
+  color: #2D3137;
+  font: 14px/20px Arial, sans-serif;
+}
+.stubActions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.btnGhost {
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(0,0,0,.12);
+  background: #fff;
+  color: #2D3137;
+  cursor: pointer;
+}
+.btnPrimary {
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: none;
+  background: #0E41D2;
+  color: #fff;
+  font: 700 16px/20px Arial, sans-serif;
+  cursor: pointer;
+}
+.btnPrimary:hover { filter: brightness(1.05); }

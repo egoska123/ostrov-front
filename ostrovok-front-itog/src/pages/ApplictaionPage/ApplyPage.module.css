@@ -1,0 +1,34 @@
+.cont {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-color: #B7C6F2;
+  position: relative; /* чтобы кнопка позиционировалась относительно контейнера */
+}
+
+/* кнопка "назад" слева от формы */
+.backBtn {
+  position: absolute;
+  left: 32px;
+  top: 32px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #0E41D2;
+  border: 1px solid rgba(14, 65, 210, 0.30);
+  cursor: pointer;
+}
+
+.backBtn:hover {
+  background: #eff4ff;
+}
+
+.backIcon {
+  width: 16px;
+  height: 16px;
+}

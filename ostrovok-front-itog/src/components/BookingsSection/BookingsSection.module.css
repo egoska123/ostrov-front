@@ -1,0 +1,46 @@
+.wrap {
+  display: flex;
+  padding: 24px 32px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  align-self: stretch;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.title {
+  margin: 0;
+  color: #2D3137;
+  font: 700 18px/22px Arial, sans-serif;
+}
+
+.segments {
+  display: flex;
+  gap: 16px;
+}
+
+.seg {
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #2D3137;
+  font: 700 14px/20px Arial, sans-serif;
+  cursor: pointer;
+}
+
+.segActive {
+  background: #F2F6FF;
+  border-color: #0E41D2;
+  color: #0E41D2;
+  box-shadow: 0 1px 0 rgba(14,65,210,.15) inset;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
